@@ -76,6 +76,7 @@ This awesome list is curated by [SubmitAITools.org](https://submitaitools.org/) 
 ## ✅ [AI Testing & QA](https://submitaitools.org/category/best-ai-testing-qa-tools)
 - [Testim](https://www.testim.io/): AI-powered test automation.
 - [Functionize](https://www.functionize.com/): Intelligent QA with machine learning.
+- [Agent QA](https://github.com/vostride/agent-qa): Evaluate AI agents on repeatable browser and mobile tasks with trajectory capture and pass/fail assertions. Source-available under FSL-1.1-ALv2; each release converts to Apache-2.0 after two years.
 
 ---
 
@@ -132,4 +133,3 @@ This awesome list is curated by [SubmitAITools.org](https://submitaitools.org/) 
 - [Datadog](https://www.datadoghq.com/): AI features for log monitoring and analysis.
 
 ---
-
