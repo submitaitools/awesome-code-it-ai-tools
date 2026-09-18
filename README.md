@@ -34,6 +34,7 @@ This awesome list is curated by [SubmitAITools.org](https://submitaitools.org/) 
 ## 👨‍💻 [AI Code Assistant](https://submitaitools.org/category/best-ai-code-assistant-tools)
 - [GitHub Copilot](https://github.com/features/copilot): Code completion and suggestions.
 - [Tabnine](https://www.tabnine.com/): AI assistant for faster coding.
+- [Orkas](https://orkas.ai/?source=gh_sacode): Open-source, local-first desktop AI workforce coordinated by a Commander through one chat. Coordinates local coding agents.
 
 ---
 
