@@ -10,6 +10,7 @@ This awesome list is curated by [SubmitAITools.org](https://submitaitools.org/) 
 - [AIOps](https://www.ibm.com/cloud/aiops): AI for IT operations.
 - [Harness](https://harness.io/): CI/CD with AI-based deployment verification.
 - [Anodot](https://www.anodot.com/): Autonomous monitoring for DevOps.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
